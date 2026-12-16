@@ -15,8 +15,8 @@ Use it for media monitoring, news aggregation, sentiment analysis, market intell
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Fox News Article API](#fox-news-article-api) | `/v2/foxnews/article` | 1 | Read one Fox News story |
-| [Fox News Search API](#fox-news-search-api) | `/v2/foxnews/search` | 1 | List Fox News stories from the front page, a section URL, or a keyword. |
+| [Fox News Article API](#fox-news-article-api) | `/v2/foxnews/article` | 100 | Read one Fox News story |
+| [Fox News Search API](#fox-news-search-api) | `/v2/foxnews/search` | 100 | List Fox News stories from the front page, a section URL, or a keyword. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Read one Fox News story: headline, byline, timestamps, and paragraphs.
 
-`GET | POST https://api.piloterr.com/v2/foxnews/article` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/foxnews/article` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -154,7 +154,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 List Fox News stories from the front page, a section URL, or a keyword.
 
-`GET | POST https://api.piloterr.com/v2/foxnews/search` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/foxnews/search` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -305,7 +305,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/foxnews/article` **1**, `/v2/foxnews/search` **1**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/foxnews/article` **100**, `/v2/foxnews/search` **100**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Fox News API return?
 
